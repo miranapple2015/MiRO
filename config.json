@@ -1,0 +1,28 @@
+{
+  "site_name": "MiRO",
+  "weather_cities": [
+    { "name": "هەولێر", "lat": 36.19, "lon": 44.01 },
+    { "name": "سلێمانی", "lat": 35.56, "lon": 45.44 },
+    { "name": "دهۆک", "lat": 36.87, "lon": 43.00 },
+    { "name": "کەرکووک", "lat": 35.47, "lon": 44.39 },
+    { "name": "هەڵەبجە", "lat": 35.18, "lon": 45.98 }
+  ],
+  "currencies": [
+    { "code": "USD", "name": "دۆلاری ئەمریکی" },
+    { "code": "EUR", "name": "یۆرۆ" },
+    { "code": "GBP", "name": "پاوەندی بەریتانی" },
+    { "code": "IRR", "name": "تمەنی ئێرانی", "toman": true },
+    { "code": "TRY", "name": "لیرەی تورکی" },
+    { "code": "AED", "name": "دیرهەمی ئیمارات" },
+    { "code": "SAR", "name": "ڕیاڵی سعودی" }
+  ],
+  "leagues": [
+    { "name": "پرێمیەر لیگ", "path": "soccer/eng.1" },
+    { "name": "لالیگا", "path": "soccer/esp.1" },
+    { "name": "سیری ئە", "path": "soccer/ita.1" },
+    { "name": "بوندێسلیگا", "path": "soccer/ger.1" },
+    { "name": "لیگ ئەن", "path": "soccer/fra.1" },
+    { "name": "چامپیۆنز لیگ", "path": "soccer/uefa.champions" },
+    { "name": "NBA", "path": "basketball/nba" }
+  ]
+}
